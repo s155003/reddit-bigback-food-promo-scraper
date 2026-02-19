@@ -1,4 +1,5 @@
 Reddit Food Promo Code Scraper
+
 A Python scraper that scans Reddit for food delivery and restaurant promo codes. It monitors 19 subreddits including r/deals, r/coupons, r/doordash, r/chipotle, and r/fastfood — extracting promo codes, discount amounts, and brand mentions from posts. Results are ranked by relevance, deduplicated, and saved to a JSON file. You can scan all subreddits at once or search Reddit-wide for a specific brand.
 
 What It Does

@@ -65,54 +65,6 @@ Scanning 19 subreddits...
   r/deals [new]...
   r/doordash [hot]...
   ...
-
-======================================================================
-  REDDIT FOOD PROMO CODE SCANNER
-  February 19, 2026  14:32:10
-======================================================================
-
-  Found 47 posts with 23 unique codes
-
-----------------------------------------------------------------------
-  TITLE                                  BRANDS             CODES
-----------------------------------------------------------------------
-  DoorDash $5 off first 3 orders code    Doordash           SAVE5NOW
-  Score:  842   2h ago   reddit.com/...
-
-  Chipotle BOGO entree promo running      Chipotle           CHIPBOGO
-  Score:  631   5h ago   reddit.com/...
-  ...
-
-======================================================================
-  UNIQUE PROMO CODES FOUND
-======================================================================
-
-  CODE: SAVE5NOW
-  Brand(s): Doordash
-  Discount: $5 off
-  Seen in 3 post(s)  |  Best relevance score: 94.2
-  Source: reddit.com/r/deals/...
-JSON file
-Results are saved to food_promo_codes.json (or brandname_codes.json for brand searches):
-json{
-  "scraped_at": "2026-02-19T14:32:10",
-  "total_posts": 47,
-  "total_codes": 23,
-  "posts": [...],
-  "codes": {
-    "SAVE5NOW": {
-      "seen_in": 3,
-      "brands": ["Doordash"],
-      "discount": "$5 off",
-      "best_url": "https://reddit.com/r/deals/...",
-      "best_score": 94.2
-    }
-  }
-}
-
-Relevance Scoring
-Each post is scored out of ~100 based on:
-SignalPointsReddit upvotesUp to 50 ptsNumber of codes found15 pts per codePosted within 24 hours+30 ptsPosted within 72 hours+15 ptsPosted within 7 days+5 ptsHigh upvote ratio (>90%)+20 ptsComment countUp to 50 pts
 Higher scores mean the post is more likely to contain a valid, recently verified promo code.
 
 Rate Limits
